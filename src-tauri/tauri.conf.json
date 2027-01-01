@@ -1,0 +1,5 @@
+{"$schema":"https://schema.tauri.app/config/2","productName":"GlassEncode","version":"0.1.0","identifier":"com.glassencode.app",
+"build":{"beforeDevCommand":"npm run dev","devUrl":"http://localhost:1420","beforeBuildCommand":"npm run build","frontendDist":"../dist"},
+"app":{"windows":[{"title":"GlassEncode","width":1100,"height":760,"minWidth":860,"minHeight":600,"decorations":false}],
+"security":{"csp":"default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost"}},
+"bundle":{"active":true,"targets":["nsis"],"icon":["icons/icon.ico"]}}
